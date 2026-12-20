@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "breachwatch": {
+      "url": "https://identity-breach-response.org/mcp"
+    }
+  }
+}
